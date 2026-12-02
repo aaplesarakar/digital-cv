@@ -2,11 +2,10 @@ BEGIN:VCARD
 VERSION:3.0
 N:Shaha;Shahensha;Kadusha;;
 FN:Shahensha Kadusha Shaha
-ORG:Freelance Digital & IT Consultant
-TITLE:IT Support & Data Management Specialist
-TEL;TYPE=WORK,VOICE:+919665166831
+TITLE:Computer Operator | IT Support & Data Management Specialist
 TEL;TYPE=CELL,VOICE:+919665166831
-EMAIL;TYPE=WORK,INTERNET:shahensha.shaha@gmail.com
+EMAIL;TYPE=PREF,INTERNET:shahenshak45@gmail.com
 URL:https://aaplesarakar.github.io/digital-cv/
 ADR;TYPE=WORK:;;Madni, Tal. Sillod;Chhatrapati Sambhajinagar;Maharashtra;;India
+NOTE:B.Com Graduate | 7+ Years CSC & Digital Operations | 2 Years Aadhaar Supervisor | 2 Years Corporate Tech Support (Integra Micro Systems).
 END:VCARD
